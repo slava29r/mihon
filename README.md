@@ -32,6 +32,41 @@ Unofficial build on current [upstream](https://github.com/mihonapp/mihon). The c
 | Extensions | Each extension shows the same library series count. |
 | Continuous reading | Chapters are one strip. The chapters behind and ahead load together, a loading gap shows at the edge while they are fetched, and the page on screen stays put. Delete-after-read waits until you leave the reader. |
 
+## Screenshots
+
+### Continuous chapter reading (off) vs continuous strip (on)
+
+Chapters used to end with a hard break and a “next chapter” prompt. With continuous reading, several chapters scroll as one strip while more load above and below.
+
+| Before (per-chapter reader) | After (continuous strip) |
+|-----------------------------|--------------------------|
+| <img src="https://github.com/slava29r/mihon/releases/download/pr-4212-screenshots/continuous_reading_before.jpg" width="280" alt="Chapter boundary between parts" /> | <img src="https://github.com/slava29r/mihon/releases/download/pr-4212-screenshots/continuous_reading_after.jpg" width="280" alt="Several chapters in one scroll" /> |
+
+### Library title counts on Sources and Extensions
+
+Pinned sources and extensions show how many library titles come from each entry (and, on sources, how many failed to update).
+
+| Sources | Extensions |
+|---------|------------|
+| <img src="https://github.com/slava29r/mihon/releases/download/pr-4212-screenshots/source_title_counts.jpg" width="280" alt="Source list with title counts" /> | <img src="https://github.com/slava29r/mihon/releases/download/pr-4212-screenshots/extension_title_counts.jpg" width="280" alt="Extension list with title counts" /> |
+
+### Source rating and vote count on library cards
+
+Turn on rating and vote display in the library “Display” sheet; cards can be sorted by source score or by number of votes.
+
+| Display settings | Library sorted by vote count |
+|------------------|------------------------------|
+| <img src="https://github.com/slava29r/mihon/releases/download/pr-4212-screenshots/library_rating_setting.jpg" width="280" alt="Library display and sort options" /> | <img src="https://github.com/slava29r/mihon/releases/download/pr-4212-screenshots/library_sorted_by_votes.jpg" width="280" alt="Library grid with ratings and votes" /> |
+
+### Download only what you are reading
+
+With the reading window enabled, auto-download queues only unread chapters after your furthest read/start. On **Updates**, a checkmark means that title received a relevant new chapter in the window; the arrow means nothing new was queued for you.
+
+| Updates | Download settings |
+|---------|-------------------|
+| <img src="https://github.com/slava29r/mihon/releases/download/pr-4212-screenshots/updates_reading_window.jpg" width="280" alt="Updates list with checkmarks" /> | <img src="https://github.com/slava29r/mihon/releases/download/pr-4212-screenshots/downloads_reading_window_settings.jpg" width="280" alt="Reading-window auto-download setting" /> |
+
+
 Download: [releases](https://github.com/slava29r/mihon/releases/latest).
 
 ---
